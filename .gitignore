@@ -1,0 +1,22 @@
+# Python environments
+.venv/
+.venv-*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Customer datasets and generated reports
+data/
+output/
+
+# Earlier practice scripts
+learning/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
